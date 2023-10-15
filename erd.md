@@ -1,1 +1,1 @@
-<iframe width="600" height="336" src="https://www.erdcloud.com/p/ag5YRfJHMerj53ur3" frameborder="0" allowfullscreen></iframe>
+![image](https://github.com/f-lab-edu/flirting/assets/30119526/596acaf4-8dda-4a1e-8aec-221a87090641)
